@@ -11,37 +11,54 @@
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-free_all(char * buffer, char * all_str)
+/****
+ * @param  the line upto the return
+ * @return return the line upto the return
+ * 
+ */
+static char * read_line_up_to_return(int fd)
 {
-    free(buffer);
-    free(all_str);
-    buffer=NULL;
-    all_str=NULL;
-    
+    size_t bytes_readed;
+    char * buffer;
+    char * line;
+    size_t return_index;
+    size_t i;
+
+    return_index=-1;
+    bytes_readed=read(fd,buffer,BUFFER_SIZE);
+    while(bytes_readed != 0){
+        bytes_readed=read(fd,buffer,BUFFER_SIZE);
+        //TODO:hacer que el buffer detecte si tiene el return 
+        //si no despues debes de realizar otra busqueda previamente 
+        //antes se a tenido que copiar los valores de buffer en el 
+        // linea para buscar un nuevo buffer si se lee y lo encuentra mandarlo al buffer
+        //falta or ensar que pasa si encuentra lo siguiente->
+        //hola esto es un ejemplo\nhola el buffer al leer hasta aahi leeria mas y ese hola se tiene que guardar en la static
+        while(buffer)
+        {
+            
+        }
+    }
+    return line;
 }
 
-get_next_line(int fd){
-    static char * last_char_printed;
-    size_t i;
+char * get_next_line(int fd){
     size_t bytes_readed;
     
-    i=0;
     if(BUFFER_SIZE <=0 || fd <3)
         return NULL;
-    char * buffer=malloc(BUFFER_SIZE);
-    
-
-
-    if(!buffer || all_str){
-        free_all(buffer,all_str);
-        return NULL;
-    }
-    
-    while(!get_position_return(readed) && bytes_readed != 0){
+    char * buffer=(char *)malloc(BUFFER_SIZE);
+    if(!buffer)
+        return (NULL); 
+    bytes_readed=read(fd,buffer,BUFFER_SIZE);
+    write(1,buffer,bytes_readed);
+    while(!get_position_return(buffer) && has_read_all_file(bytes_readed))
+    {
         bytes_readed=read(fd,buffer,BUFFER_SIZE);
-        while(buffer[i]!=last_char_printed)
-            i++;
-              
+        write(1,buffer,bytes_readed);            
     }
-    free_all(buffer,all_str);
+    
+    free(buffer);
+    buffer=NULL;
+    return buffer;
 }

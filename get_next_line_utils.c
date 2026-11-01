@@ -10,30 +10,21 @@ char *get_position_return(char * buffer)
     }
     return NULL;
 }
-int has_read_all_file (char * buffer)
+int has_read_all_file (size_t bytes_red)
 {
-    size_t len;
-    if(!buffer)
-        return (NULL);
-    while(buffer[len] != '\n')
-        len++;
-    len++;
-    if(len>=BUFFER_SIZE)
-        return 0;
-    return 1;
-    
+    return (bytes_red==0);
 }
 
-char * gnl (char * buffer, char * last_char_printed)
-{
-    char * end_at;
+// char * gnl (char * buffer, char * last_char_printed)
+// {
+//     char * end_at;
     
-    size_t i;
-    if(!buffer)
-        return (NULL);
+//     size_t i;
+//     if(!buffer)
+//         return (NULL);
     
-    while(buffer[i] != last_char_printed && i < BUFFER_SIZE)
-        i++;
-    end_at=buffer[i];
-    return  end_at;
-}
+//     while(buffer[i] != last_char_printed && i < BUFFER_SIZE)
+//         i++;
+//     end_at=buffer[i];
+//     return  end_at;
+// }
