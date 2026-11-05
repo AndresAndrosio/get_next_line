@@ -1,20 +1,45 @@
 # include "get_next_line.h"
 
-char *get_position_return(char * buffer)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-    
-    while(buffer++){
-        if(*buffer =='\n'){
-            return buffer; 
-        }
-    }
-    return NULL;
-}
-int has_read_all_file (size_t bytes_red)
-{
-    return (bytes_red==0);
-}
+	size_t	i;
 
+	i = 0;
+	if (src == NULL && dest == NULL)
+		return (dest);
+	while (i < n)
+	{
+		((char *)dest)[i] = ((const char *)src)[i];
+		i++;
+	}
+	return (dest);
+}
+void * free_all(char ** first, char ** second)
+{
+	if(*first!=NULL)
+		free(*first);
+	*first=NULL;
+	if(*second!=NULL)
+		free(*second);
+	*second=NULL;
+	return NULL;
+}
+void * free_one(char ** first)
+{
+	if(*first!=NULL)
+		free(*first);
+	*first=NULL;
+	return NULL;
+}
+void *compact_malloc(char **c,size_t s)
+{
+	if(!c)
+		return NULL;
+	*c = malloc(sizeof(char)*s);
+	if(!*c)
+		return NULL;
+	return *c;
+}
 // char * gnl (char * buffer, char * last_char_printed)
 // {
 //     char * end_at;

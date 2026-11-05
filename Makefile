@@ -1,7 +1,7 @@
 NAME = get_next_line_main
 
 CC = cc
-CFLAGS = -g -Wall -Wextra -Werror
+CFLAGS = -g -Wall -Wextra -Werror -D BUFFER_SIZE=1
 AR = ar rcs
 RM = rm -f
 
