@@ -7,10 +7,13 @@ int main(void)
     int fd = open("./test.html",O_RDONLY );
     hola=get_next_line(fd);
     printf("phrase:%s",hola);
-    // hola=get_next_line(fd);
-    // printf("phrase:%s",hola);
-    // hola=get_next_line(fd);
-    // printf("phrase:%c",(char)hola[0]);
+    free(hola);
+    hola=get_next_line(fd);
+    printf("phrase:%s",hola);
+    free(hola);
+    hola=get_next_line(fd);
+    printf("phrase:%s",hola);
+    free(hola);
     // hola=get_next_line(fd);
     // printf("phrase:%s",hola);
  

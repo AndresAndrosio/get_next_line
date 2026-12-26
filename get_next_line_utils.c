@@ -16,12 +16,16 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 }
 void * free_all(char ** first, char ** second)
 {
-	if(*first!=NULL)
+	if(first!=NULL && *first!=NULL)
+	{
 		free(*first);
-	*first=NULL;
-	if(*second!=NULL)
+		*first=NULL;
+	}
+	if(second!=NULL && *second!=NULL)
+	{
 		free(*second);
-	*second=NULL;
+		*second=NULL;
+	}
 	return NULL;
 }
 void * free_one(char ** first)
@@ -31,6 +35,7 @@ void * free_one(char ** first)
 	*first=NULL;
 	return NULL;
 }
+
 void *compact_malloc(char **c,size_t s)
 {
 	if(!c)
@@ -39,6 +44,19 @@ void *compact_malloc(char **c,size_t s)
 	if(!*c)
 		return NULL;
 	return *c;
+}
+size_t len(char *str){
+	size_t char_amount;
+
+	char_amount=0;
+	if(str){
+		while(*str)
+		{
+			str++;
+			char_amount++;
+		}
+	}
+	return char_amount;
 }
 // char * gnl (char * buffer, char * last_char_printed)
 // {
