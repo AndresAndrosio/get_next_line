@@ -1,7 +1,7 @@
-NAME = get_next_line.a
+NAME = get_next_line_main
 
 CC = cc
-CFLAGS = -g -Wall -Wextra -Werror
+CFLAGS = -g -Wall -Wextra -Werror -D BUFFER_SIZE=1
 AR = ar rcs
 RM = rm -f
 
@@ -11,7 +11,7 @@ OBJS = $(SRCS:.c=.o)
 all: $(NAME)
 
 $(NAME):  $(OBJS) 
-	$(AR) $(NAME) $(OBJS) 
+	$(CC) $(OBJS) -o $(NAME) 
 
 %.o: %.c $(LIBFT_H)
 	$(CC) $(CFLAGS) -c $< -o $@
