@@ -12,7 +12,6 @@
 
 #include "get_next_line.h"
 
-
 void	*free_all(char **first, char **second)
 {
 	if (first != NULL && *first != NULL)

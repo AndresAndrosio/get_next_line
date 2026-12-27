@@ -3,20 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: arozados <arozados@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: dockeruser <dockeruser@student.42.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 17:55:25 by arozados          #+#    #+#             */
-/*   Updated: 2026/11/05 16:08:32 by arozados         ###   ########.fr       */
+/*   Updated: 2026/12/27 17:11:53 by dockeruser       ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-
 /**
  * Join two strings into a new string and free the first string.
  * @param str1 Pointer to the first string (to be freed).
  * @param str2 Pointer to the second string. (NOT freed)
-
  * @return The concatenated string, or NULL on failure.
  */
 static char	*join(char **str1, char **str2)
@@ -78,8 +76,8 @@ void	get_str_after_return(char **line, char **str_after_return)
 	new_line[index_return] = '\0';
 	(*str_after_return)[len_after_return_str] = '\0';
 	while (len_after_return_str--)
-		(*str_after_return)[len_after_return_str] =
-			(*line)[len_after_return_str + index_return];
+		(*str_after_return)[len_after_return_str]
+			= (*line)[len_after_return_str + index_return];
 	while (index_return--)
 		new_line[index_return] = (*line)[index_return];
 	free_one(line);
