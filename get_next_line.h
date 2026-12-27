@@ -6,7 +6,7 @@
 /*   By: dockeruser <dockeruser@student.42.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 17:01:42 by dockeruser        #+#    #+#             */
-/*   Updated: 2026/12/27 17:05:21 by dockeruser       ###   ########.fr       */
+/*   Updated: 2026/12/27 17:17:11 by dockeruser       ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,8 +22,6 @@
 # include <stdio.h>
 
 char	*get_next_line(int fd);
-char	*get_position_return(char *buffer);
-int		has_read_all_file(size_t bytes_red);
 void	*free_all(char **first, char **second);
 void	*free_one(char **first);
 /**

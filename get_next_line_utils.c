@@ -6,7 +6,7 @@
 /*   By: dockeruser <dockeruser@student.42.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 17:01:42 by dockeruser        #+#    #+#             */
-/*   Updated: 2026/12/27 17:05:16 by dockeruser       ###   ########.fr       */
+/*   Updated: 2026/12/27 17:18:07 by dockeruser       ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,16 +60,3 @@ size_t	len(char *str)
 	}
 	return (char_amount);
 }
-// char * gnl (char * buffer, char * last_char_printed)
-// {
-//     char * end_at;
-
-//     size_t i;
-//     if(!buffer)
-//         return (NULL);
-
-//     while(buffer[i] != last_char_printed && i < BUFFER_SIZE)
-//         i++;
-//     end_at=buffer[i];
-//     return (end_at);
-// }
