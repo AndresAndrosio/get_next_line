@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_utils_bonus.c                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dockeruser <dockeruser@student.42.fr>      +#+  +:+       +#+        */
+/*   By: arozados <arozados@student.42madrid.c      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/27 17:01:42 by dockeruser        #+#    #+#             */
-/*   Updated: 2026/12/27 17:26:33 by dockeruser       ###   ########.fr       */
+/*   Created: 2026/12/27 20:26:16 by arozados          #+#    #+#             */
+/*   Updated: 2026/12/27 20:26:20 by arozados         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

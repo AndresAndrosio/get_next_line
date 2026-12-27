@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dockeruser <dockeruser@student.42.fr>      +#+  +:+       +#+        */
+/*   By: arozados <arozados@student.42madrid.c      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/28 17:55:25 by arozados          #+#    #+#             */
-/*   Updated: 2026/12/27 17:11:53 by dockeruser       ###   ########.fr       */
+/*   Created: 2026/12/27 20:27:35 by arozados          #+#    #+#             */
+/*   Updated: 2026/12/27 20:27:38 by arozados         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
